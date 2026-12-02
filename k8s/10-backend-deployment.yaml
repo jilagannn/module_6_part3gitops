@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/jilagannn/module_6_part3-backend:88eb9a47c46e3fe78f915362f16343177d5a7c0b
+          image: ghcr.io/jilagannn/module_6_part3-backend:48b73f0ca89028b22612a0852c371178f60367b5
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
